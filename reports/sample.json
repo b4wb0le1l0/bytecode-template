@@ -1,0 +1,103 @@
+{
+  "classCount": 8,
+  "maxDepth": 1,
+  "averageDepth": 0.625,
+  "averageFields": 0.875,
+  "averageOverrides": 0.75,
+  "abc": {
+    "a": 6,
+    "b": 35,
+    "c": 7,
+    "value": 36.193922141707716
+  },
+  "classes": {
+    "AKt": {
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 6,
+        "b": 20,
+        "c": 7,
+        "value": 22.02271554554524
+      }
+    },
+    "P1": {
+      "depth": 1,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    "P2": {
+      "depth": 1,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    "P3": {
+      "depth": 1,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    "P4": {
+      "depth": 1,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    "Point": {
+      "depth": 1,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    "X": {
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    "YImpl": {
+      "depth": 0,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    }
+  }
+}
